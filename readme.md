@@ -1,4 +1,5 @@
-Interpretable Predictive Modeling of Postpartum Surgical Site Infections
+Interpretable Predictive Modeling of Postpartum Surgical Site Infections:-
+
 Developed and evaluated machine learning models to predict postpartum surgical site infections (SSI) using clinical data from 8,918 caesarean deliveries across Ugandan hospitals (8.1% prevalence).
 
 Built an end-to-end ML pipeline including data cleaning, feature engineering, imputation, and class imbalance handling (SMOTENC)
