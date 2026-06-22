@@ -1,4 +1,4 @@
-# Interpretable Predictive Modeling of Postpartum Surgical Site Infections# Interpretable Predictive Modeling Project Highlights
+# Interpretable Predictive Modeling of Postpartum Surgical Site Infections
 - Built an end-to-end ML pipeline including **data cleaning, feature engineering, imputation, and class imbalance handling (SMOTENC)**
 - Trained and compared **Logistic Regression, Random Forest, SVM, and XGBoost**
 - Achieved **high sensitivity (Recall: 0.99)** with Logistic Regression, making it suitable for clinical screening
